@@ -1,4 +1,4 @@
-# XML to PDF Converter
+# Description
 
 The pdf_generator script is a utility designed to convert XML files into PDF articles using Python. Each XML file corresponds to a single PDF output. The script employs the `lxml` and `python-docx` libraries to extract data and populate a structured `DOCX` layout. Once the DOCX file is created, LibreOffice is utilized to convert it into a PDF document. For any questions or contributions, feel free to contact the maintainers at SciELO.
 

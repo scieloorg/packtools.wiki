@@ -2,7 +2,7 @@
 O script `pdf_generator` é uma ferramenta projetada para converter arquivos XML para formato PDF utilizando Python. Cada arquivo XML corresponde a um único PDF gerado. O script utiliza as bibliotecas lxml e python-docx para extrair dados e preencher um layout estruturado em DOCX. Após a criação do arquivo DOCX, o LibreOffice é usado para converter o intermediário DOCX em um documento PDF. Em caso de dúvidas ou contribuições, entre em contato conosco.
 
 # Instalação
-É preciso instalar o packtools para poder usar o utilitário `pdf_generator`. Isso é possível a partir de dois modos:
+É preciso instalar o `packtools` para poder usar o utilitário `pdf_generator`. Isso é possível a partir de dois modos:
 
 ## Usando pip
 ```bash

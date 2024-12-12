@@ -2,9 +2,25 @@
 
 The pdf_generator script is a utility designed to convert XML files into PDF articles using Python. Each XML file corresponds to a single PDF output. The script employs the `lxml` and `python-docx` libraries to extract data and populate a structured `DOCX` layout. Once the DOCX file is created, LibreOffice is utilized to convert it into a PDF document. For any questions or contributions, feel free to contact the maintainers at SciELO.
 
+# Installation
+To install the necessary dependencies, follow these steps:
+
+## Using pip
+
+```bash
+pip install packtools
+```
+
+## From source
+```bash
+git clone https://github.com/scieloorg/packtools.git
+cd packtools
+python setup.py install
+```
+
 # Usage
 
-To use the utility, you need to provide the path to the SciELO XML file and the desired output path for the PDF file. Optionally, you can provide a DOCX layout file for custom formatting.
+To use the utility, you need to provide the path to the SciELO XML file and the desired output path for the PDF file. Optionally, you can provide a DOCX layout file for custom formatting. You can find a default layout file [here](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx). This file contains a set of predefined DOCX styles used to format the article content.
 
 ## Command-Line Arguments
 
@@ -22,9 +38,6 @@ optional arguments:
   -o PATH_TO_WRITE, --pdf PATH_TO_WRITE
                         Path for writing the PDF file.
 ```
-
-You can find a default layout file [here](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx). This file contains a set of predefined DOCX styles used to format the article content.
-
 
 ## Example
 

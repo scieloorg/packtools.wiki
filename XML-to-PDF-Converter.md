@@ -45,7 +45,7 @@ Documento intermediário salvo em ./a1.docx
 convert /home/user/a1.docx as a Writer document -> /home/user/a1.pdf using filter : writer_pdf_Export
 ```
 
-### Screenshots
+## Screenshots
 
 ![image](https://github.com/user-attachments/assets/3262b887-fc4e-48ee-b792-8ead8f3e8b50)
 **Figure 1.** XML file used as input.

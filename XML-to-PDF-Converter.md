@@ -20,7 +20,7 @@ python setup.py install
 
 # Usage
 
-To use the utility, you need to provide the path to the SciELO XML file and the desired output path for the PDF file. Optionally, you can provide a DOCX layout file for custom formatting. You can find a default layout file [here](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx). This file contains a set of predefined DOCX styles used to format the article content.
+To use the utility, you need to provide the path to the XML file and the desired output path for the PDF file. Optionally, you can provide a DOCX layout file for custom formatting. You can find a default layout file [here](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx). This file contains a set of predefined DOCX styles used to format the article content.
 
 ## Command-Line Arguments
 

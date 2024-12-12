@@ -29,20 +29,20 @@ You can find a default layout file [here](https://github.com/scieloorg/packtools
 ## Example
 
 ```bash
-pdf_generator -i path/to/scielo.xml -o path/to/output.pdf
+pdf_generator -i path/to/article.xml -o path/to/article.pdf
 ```
 
 If you have a custom DOCX layout file, you can include it as follows:
 
 ```bash
-pdf_generator -i path/to/scielo.xml -l path/to/layout.docx -o path/to/output.pdf
+pdf_generator -i path/to/article.xml -l path/to/layout.docx -o path/to/article.pdf
 ```
 
 Output:
 
 ```bash
-Documento intermediário salvo em ./a1.docx
-convert /home/user/a1.docx as a Writer document -> /home/user/a1.pdf using filter : writer_pdf_Export
+Documento intermediário salvo em path/to/article.docx
+convert /home/user/article.docx as a Writer document -> /home/user/article.pdf using filter : writer_pdf_Export
 ```
 
 ## Screenshots

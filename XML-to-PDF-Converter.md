@@ -9,18 +9,15 @@ To use the XML to PDF converter, you must have LibreOffice version 24.2 installe
 # Installation
 You can install packtools in two ways:
 
-## Using pip
+
+## Linux
 
 ```bash
-pip install packtools
+pip install packtools>=4.10.0
 ```
 
-## From source
-```bash
-git clone https://github.com/scieloorg/packtools.git
-cd packtools
-python setup.py install
-```
+## Windows
+...
 
 
 # Usage

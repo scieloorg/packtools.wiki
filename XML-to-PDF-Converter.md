@@ -13,14 +13,53 @@ You can install packtools in two ways:
 ## Linux
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install packtools>=4.10.0
 ```
 
 ## Windows
-...
+Create a new folder named scielo-packtools-v4.x
+```bash
+md scielo-packtools-v4.x
+```
 
+Access the folder named scielo-packtools-v4.x
+```bash
+cd scielo-packtools-v4.x
+```
+
+Create a virtual environment named `env`
+```bash
+python3 -m venv env
+```
+
+Activate the virtual environment
+```bash
+env\Scripts\activate
+```
+
+Install packtools
+```
+pip install packtools>=4.10.0
+```
+
+Deactivate the virtual environment
+```bash
+deactivate
+```
 
 # Usage
+
+Access the folder named scielo-packtools-v4.x
+```bash
+cd scielo-packtools-v4.x
+```
+
+Activate the virtual environment
+```bash
+env\Scripts\activate
+```
 
 To use the utility, you need to provide the path to the XML file and the desired output path for the PDF file. Optionally, you can provide a DOCX layout file for custom formatting. You can find a default layout file [here](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx). This file contains a set of predefined DOCX styles used to format the article content.
 

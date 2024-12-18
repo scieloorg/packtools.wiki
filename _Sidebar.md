@@ -2,6 +2,4 @@
 | --- | --- |
 
 ***
-
-* **[Home](https://github.com/scieloorg/packtools/wiki/Home)**
 * **[XML to PDF Converter](https://github.com/scieloorg/packtools/wiki/XML-to-PDF-Converter)**

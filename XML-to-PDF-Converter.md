@@ -45,44 +45,44 @@ pip install packtools>=4.10.0
 ```
 
 ## Windows
-Create a new folder named scielo-packtools-v4.x
+Crie uma nova pasta chamada scielo-packtools-v4.x:
 ```bash
 md scielo-packtools-v4.x
 ```
 
-Access the folder named scielo-packtools-v4.x
+Acesse a pasta criada:
 ```bash
 cd scielo-packtools-v4.x
 ```
 
-Create a virtual environment named `env`
+Crie um ambiente virtual chamado env:
 ```bash
 python3 -m venv env
 ```
 
-Activate the virtual environment
+Ative o ambiente virtual:
 ```bash
 env\Scripts\activate
 ```
 
-Install packtools
+Instale o packtools:
 ```
 pip install packtools>=4.10.0
 ```
 
-Deactivate the virtual environment
+Desative o ambiente virtual:
 ```bash
 deactivate
 ```
 
-# Usage
+# Uso
 
-Access the folder named scielo-packtools-v4.x
+Acesse a pasta scielo-packtools-v4.x:
 ```bash
 cd scielo-packtools-v4.x
 ```
 
-Activate the virtual environment
+Ative o ambiente virtual:
 ```bash
 env\Scripts\activate
 ```

@@ -1,7 +1,93 @@
-# Descrição
-O script `pdf_generator` é uma ferramenta projetada para converter arquivos XML para formato PDF utilizando Python. Cada arquivo XML corresponde a um único PDF gerado. O script utiliza as bibliotecas lxml e python-docx para extrair dados e preencher um layout estruturado em DOCX. Após a criação do arquivo DOCX, o LibreOffice é usado para converter o intermediário DOCX em um documento PDF. Por isso, é preciso tê-lo instalado no sistema; consulte a página de [Pré-requisitos](https://github.com/scieloorg/packtools/wiki/Prerequisites-pt-BR.md). Em caso de dúvidas ou contribuições, entre em contato conosco.
+# Descrição (MVP1)
+
+O `pdf_generator` é uma ferramenta de linha de comando projetada para converter arquivos XML em artigos no formato PDF.
+
+# Tecnologias
+
+- Python 3.x
+- lxml
+- python-docx
+- LibreOffice
+
+# Funcionalidades
+
+* **Suporte a Idioma Único**: Gera PDFs em um único idioma, garantindo consistência.
+* **Tabelas Básicas**: Suporte a tabelas que ocupam uma única coluna, sem células mescladas.
+* **Layout em Duas Colunas**: Adota um layout padrão em duas colunas para o texto.
+* **Estilização de Seções**: Formata automaticamente as seções de acordo com sua hierarquia.
+* **Citações Simples**: Formata citações de maneira limpa e direta.
+* **Cabeçalhos e Rodapés**:
+   * **Cabeçalho da Primeira Página**: Inclui o nome do periódico e o DOI do artigo.
+   * **Cabeçalho das Páginas Subsequentes**: Inclui o nome do periódico e o título curto do artigo.
+* **Rodapés**: Inclui a numeração de páginas, detalhes da edição e "cite as" (na primeira página).
+* **Formatos Intermediários**: Suporte à geração de arquivos intermediários no formato `.docx`.
+
+# Versões Futuras
+
+- Versão com interface web.
+- Versão em formato de biblioteca.
+- Suporte a novas estruturas de documentos.
+- Novos templates para PDF.
+
+# Pré-requisitos
+
+Para usar o conversor de XML para PDF, é necessário ter o LibreOffice versão 24.2 instalado. Você pode baixá-lo diretamente [neste link](https://www.libreoffice.org/donate/dl/deb-x86_64/24.2.7/pt-BR/LibreOffice_24.2.7_Linux_x86-64_deb.tar.gz) ou visitar o site do LibreOffice.
+
+# Instalação
+
+Você pode instalar o `packtools` de duas maneiras:
+
+## Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install packtools>=4.10.0
+```
+
+## Windows
+Create a new folder named scielo-packtools-v4.x
+```bash
+md scielo-packtools-v4.x
+```
+
+Access the folder named scielo-packtools-v4.x
+```bash
+cd scielo-packtools-v4.x
+```
+
+Create a virtual environment named `env`
+```bash
+python3 -m venv env
+```
+
+Activate the virtual environment
+```bash
+env\Scripts\activate
+```
+
+Install packtools
+```
+pip install packtools>=4.10.0
+```
+
+Deactivate the virtual environment
+```bash
+deactivate
+```
 
 # Uso
+
+Access the folder named scielo-packtools-v4.x
+```bash
+cd scielo-packtools-v4.x
+```
+
+Activate the virtual environment
+```bash
+env\Scripts\activate
+```
+
 Para usar o utilitário `pdf_generator`, forneça o caminho para o arquivo XML que representa um artigo e o caminho desejado para o PDF de saída. Opcionalmente, você pode fornecer um arquivo de layout DOCX para formatação. Há um arquivo de layout padrão [aqui](https://github.com/scieloorg/packtools/blob/master/tests/fixtures/pdf/layout.docx), que contém um conjunto de estilos DOCX predefinidos usados para formatar o conteúdo do artigo.
 
 ## Argumentos da Linha de Comando

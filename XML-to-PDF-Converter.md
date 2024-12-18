@@ -1,10 +1,36 @@
-# Description
+# Description (MVP1)
 
-The `pdf_generator` script is a utility designed to convert XML files into PDF articles using Python. Each XML file corresponds to a single PDF output. The script employs the `lxml` and `python-docx` libraries to extract data and populate a structured `DOCX` layout. Once the DOCX file is created, LibreOffice is utilized to convert it into a PDF document. Therefore, it must be installed on the system; refer to the [Prerequisites](https://github.com/scieloorg/packtools/wiki/Prerequisites.md) page. For any questions or contributions, feel free to contact the maintainers at SciELO.
+The `pdf_generator` is a command line utility designed to convert XML files into PDF articles. 
+
+# Technologies
+
+- Python 3.x
+- lxml
+- python-docx
+- LibreOffice
+
+# Features
+
+* Single Language Support: Generates PDFs in a single language for consistency.
+* Basic Tables: Supports tables occupying a single column, without merged cells.
+* Two-Column Layout: Adopts a standard two-column layout for text.
+* Section Styling: Automatically styles sections according to their hierarchy.
+* Simple Citations: Formats citations in a clean and straightforward style.
+* Headers and Footers:
+   * First Page Header: Includes the journal name and the article DOI.
+   * Subsequent Pages Header: Includes the journal name and the short article title.
+* Footers: Includes page numbers, issue details, and “cite as” (on the first page).
+* Intermediate Formats: Supports generation of .docx intermediate files.
+
+# Future versions
+- Web Interface version
+- Library version
+- New document structures
+- New pdf templates
 
 # Prerequisites
 
-To use the XML to PDF converter, you must have LibreOffice version 24.2 installed. You can download it directly from [this link](https://www.libreoffice.org/donate/dl/deb-x86_64/24.2.7/pt-BR/LibreOffice_24.2.7_Linux_x86-64_deb.tar.gz) or visit the LibreOffice website. Detailed installation steps are available on the website’s [Installation Instructions](https://www.libreoffice.org/get-help/install-howto) page.
+To use the XML to PDF converter, you must have LibreOffice version 24.2 installed. You can download it directly from [this link](https://www.libreoffice.org/donate/dl/deb-x86_64/24.2.7/pt-BR/LibreOffice_24.2.7_Linux_x86-64_deb.tar.gz) or visit the LibreOffice website. 
 
 # Installation
 You can install packtools in two ways:

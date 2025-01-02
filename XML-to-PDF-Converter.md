@@ -75,14 +75,14 @@ Desative o ambiente virtual:
 deactivate
 ```
 
-# Uso
+# Usage
 
-Acesse a pasta scielo-packtools-v4.x:
+Access the `scielo-packtools-v4.x` folder:  
 ```bash
 cd scielo-packtools-v4.x
 ```
 
-Ative o ambiente virtual:
+Activate the virtual environment:  
 ```bash
 env\Scripts\activate
 ```

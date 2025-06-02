@@ -1,0 +1,3 @@
+# ¡Bienvenido al wiki de packtools!
+
+El proyecto packtools es una biblioteca de Python y un conjunto de utilidades de línea de comandos desarrollados para manipular paquetes y archivos XML del SciELO Publishing Schema (SPS). Está diseñado para simplificar y automatizar la validación, conversión y manipulación de archivos XML utilizados en la publicación de contenido académico. El objetivo principal de esta iniciativa es gestionar archivos XML de SciELO, proporcionando herramientas eficientes para la validación, generación de HTML y PDF, optimización de paquetes, entre otros. Actualmente, hay soporte para Python a partir de la versión 3.9.

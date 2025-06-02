@@ -1,5 +1,5 @@
-| [en-US](https://github.com/scieloorg/packtools/wiki/Home) | [pt-BR](https://github.com/scieloorg/packtools/wiki/Home-pt-BR) |
-| --- | --- |
+| [en-US](https://github.com/scieloorg/packtools/wiki/Home) | [pt-BR](https://github.com/scieloorg/packtools/wiki/Home-pt-BR) | [es-ES](https://github.com/scieloorg/packtools/wiki/Home-es-ES) |
+| --- | --- | --- |
 
 ***
 

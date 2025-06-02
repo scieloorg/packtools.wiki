@@ -34,53 +34,35 @@ O `pdf_generator` é uma ferramenta de linha de comando projetada para converter
 Para usar o conversor de XML para PDF, é necessário ter o LibreOffice versão 24.2 instalado. Você pode baixá-lo diretamente [neste link](https://www.libreoffice.org/donate/dl/deb-x86_64/24.2.7/pt-BR/LibreOffice_24.2.7_Linux_x86-64_deb.tar.gz) ou visitar o site do LibreOffice.
 
 # Instalação
+O Packtools pode ser instalado usando o pip. As seções a seguir fornecem instruções passo a passo para instalação em sistemas Linux e Windows.
 
-Você pode instalar o `packtools` de duas maneiras:
 
 ## Linux
 
+Crie uma pasta, entre nela, crie um ambiente virtual chamado .venv, ative-o e instale o packtools:
 ```bash
+mkdir scielo-packtools
+cd scielo-packtools
 python3 -m venv .venv
 source .venv/bin/activate
 pip install packtools>=4.10.0
 ```
 
 ## Windows
-Crie uma nova pasta chamada `scielo-packtools-v4.x`  
+Crie uma pasta, entre nela, crie um ambiente virtual chamado .venv e instale o packtools:
 ```bash
-md scielo-packtools-v4.x
-```
-
-Acesse a pasta chamada `scielo-packtools-v4.x`  
-```bash
-cd scielo-packtools-v4.x
-```
-
-Crie um ambiente virtual chamado `env`  
-```bash
-python3 -m venv env
-```
-
-Ative o ambiente virtual  
-```bash
-env\Scripts\activate
-```
-
-Instale o `packtools`  
-```bash
+md scielo-packtools
+cd scielo-packtools
+python3 -m venv .venv
+.venv\Scripts\activate
 pip install packtools>=4.10.0
-```
-
-Desative o ambiente virtual  
-```bash
-deactivate
 ```
 
 # Uso
 
-Acesse a pasta chamada `scielo-packtools-v4.x`  
+Acesse a pasta chamada `scielo-packtools`  
 ```bash
-cd scielo-packtools-v4.x
+cd scielo-packtools
 ```
 
 Ative o ambiente virtual  

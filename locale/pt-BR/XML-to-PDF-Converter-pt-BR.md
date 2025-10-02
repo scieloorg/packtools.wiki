@@ -12,7 +12,10 @@ O `pdf_generator` é uma ferramenta de linha de comando projetada para converter
 # Funcionalidades
 
 * **Suporte a Idioma Único**: Gera PDFs em um único idioma, garantindo consistência.
-* **Tabelas Básicas**: Suporte a tabelas que ocupam uma única coluna, sem células mescladas.
+* **Tabelas Complexas**: Suporte a tabelas com células mescladas.
+* **Layout de Tabelas**: Decide, automaticamente, se a tabela deve ocupar a página inteira ou apenas uma coluna do layout.
+* **Figuras**: Suporte a figuras remotas ou locais.
+* **Layout de Figuras**: Decide, automaticamente, se a figura deve ocupar a página inteira ou apenas uma coluna do layout.
 * **Layout em Duas Colunas**: Adota um layout padrão em duas colunas para o texto.
 * **Estilização de Seções**: Formata automaticamente as seções de acordo com sua hierarquia.
 * **Citações Simples**: Formata citações de maneira limpa e direta.

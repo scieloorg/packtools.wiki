@@ -12,15 +12,18 @@ El `pdf_generator` es una herramienta de línea de comandos diseñada para conve
 # Funcionalidades
 
 * **Soporte de Idioma Único**: Genera PDFs en un solo idioma, garantizando consistencia.
-* **Tablas Básicas**: Soporte para tablas que ocupan una sola columna, sin celdas combinadas.
-* **Diseño en Dos Columnas**: Adopta un diseño estándar de dos columnas para el texto.
-* **Estilización de Secciones**: Da formato automáticamente a las secciones según su jerarquía.
-* **Citas Simples**: Da formato a las citas de manera clara y directa.
+* **Tablas Complejas**: Soporta tablas con celdas combinadas.
+* **Diseño de Tablas**: Decide automáticamente si la tabla debe ocupar toda la página o solo una columna.
+* **Figuras**: Soporta figuras remotas o locales.
+* **Diseño de Figuras**: Decide automáticamente si la figura debe ocupar toda la página o solo una columna.
+* **Diseño en Dos Columnas**: Adopta un diseño predeterminado de dos columnas para el texto.
+* **Estilización de Secciones**: Da formato automático a las secciones de acuerdo con su jerarquía.
+* **Citas Simples**: Da formato a las citas de manera limpia y directa.
 * **Encabezados y Pies de Página**:
-   * **Encabezado de la Primera Página**: Incluye el nombre de la revista y el DOI del artículo.
-   * **Encabezado de las Páginas Siguientes**: Incluye el nombre de la revista y el título corto del artículo.
-* **Pies de Página**: Incluye la numeración de páginas, detalles de la edición y "cite as" (en la primera página).
-* **Formatos Intermedios**: Soporte para la generación de archivos intermedios en formato `.docx`.
+  * **Encabezado de la Primera Página**: Incluye el nombre de la revista y el DOI del artículo.
+  * **Encabezados de las Páginas Siguientes**: Incluyen el nombre de la revista y el título corto del artículo.
+  * **Pies de Página**: Incluyen la numeración de páginas, detalles de la edición y “cite as” (en la primera página).
+* **Formatos Intermedios**: Soporta la generación de archivos intermedios en formato .docx.
 
 # Versiones Futuras
 

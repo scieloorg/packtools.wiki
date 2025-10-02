@@ -6,3 +6,4 @@
 * **[Home](https://github.com/scieloorg/packtools/wiki/Home)**
 * **[XML Data Checker](https://github.com/scieloorg/packtools/wiki/XML-Data-Checker)**
 * **[XML to PDF Converter](https://github.com/scieloorg/packtools/wiki/XML-to-PDF-Converter)**
+* **[XML to PDF Converter - Library](https://github.com/scieloorg/packtools/wiki/XML-to-PDF-Converter-Library)**

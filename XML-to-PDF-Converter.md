@@ -11,16 +11,19 @@ The `pdf_generator` is a command line utility designed to convert XML files into
 
 # Features
 
-* Single Language Support: Generates PDFs in a single language for consistency.
-* Basic Tables: Supports tables occupying a single column, without merged cells.
-* Two-Column Layout: Adopts a standard two-column layout for text.
-* Section Styling: Automatically styles sections according to their hierarchy.
-* Simple Citations: Formats citations in a clean and straightforward style.
-* Headers and Footers:
-   * First Page Header: Includes the journal name and the article DOI.
-   * Subsequent Pages Header: Includes the journal name and the short article title.
-* Footers: Includes page numbers, issue details, and “cite as” (on the first page).
-* Intermediate Formats: Supports generation of .docx intermediate files.
+* **Single-Language Support**: Generates PDFs in a single language, ensuring consistency.
+* **Complex Tables**: Supports tables with merged cells.
+* **Table Layout**: Automatically decides whether a table should span the full page or a single column.
+* **Figures**: Supports both remote and local figures.
+* **Figure Layout**: Automatically decides whether a figure should span the full page or a single column.
+* **Two-Column Layout**: Uses a default two-column layout for text.
+* **Section Styling**: Automatically formats sections according to their hierarchy.
+* **Simple Citations**: Formats citations in a clean and direct way.
+* **Headers and Footers**:
+  * **First Page Header**: Includes the journal name and article DOI.
+  * **Subsequent Page Headers**: Includes the journal name and short article title.
+  * **Footers**: Includes page numbering, issue details, and “cite as” (on the first page).
+* **Intermediate Formats**: Supports generation of intermediate files in .docx format.
 
 # Future versions
 - Web Interface version

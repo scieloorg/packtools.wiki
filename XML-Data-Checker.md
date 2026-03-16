@@ -71,7 +71,6 @@ mkdir scielo-packtools
 cd scielo-packtools
 python3 -m venv .venv
 source .venv/bin/activate
-pip install packtools>=4.10.0
 ```
 
 ## Windows
@@ -81,9 +80,18 @@ md scielo-packtools
 cd scielo-packtools
 python3 -m venv .venv
 .venv\Scripts\activate
-pip install packtools>=4.10.0
+
 ```
 
+Check the most recent version and set the name
+https://github.com/scieloorg/packtools/releases
+
+
+For instance, 4.16.0, then execute:
+
+```console
+$ pip install https://github.com/scieloorg/packtools/archive/refs/tags/4.16.0.zip
+```
 
 # Usage
 Before using the utility, make sure your virtual environment is active. Change to the `scielo-packtools` directory and activate the environment if needed. When running the command, specify the path to the XML file or folder and the desired output directory. Keep in mind that these two parameters are mandatory and must be provided in the specified order (first, the XML file or folder, then the output directory).
